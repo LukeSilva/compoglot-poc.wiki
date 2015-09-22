@@ -29,7 +29,7 @@ The person has a house.
 May
 </td><td>
 May I go?<br>
-They may leave tomorrow.
+They may leave.
 </td><td></td></tr>
 
 <tr><td>4</td><td>
@@ -54,7 +54,7 @@ The food must be nice .
 Should
 </td><td>
 We should study.<br>
-The event should start soon.
+The event should start.
 </td><td></td></tr>
 
 <tr><td>8</td><td>
@@ -150,7 +150,7 @@ He talked with his father.
 <tr><td>23</td><td>
 To tell
 </td><td>
-She told her mother, that fish are swimming.
+She told her mother that fish are swimming.
 </td><td></td></tr>
 
 <tr><td>24</td><td>
@@ -331,7 +331,7 @@ The boy cut the cake.
 <tr><td>53</td><td>
 To check
 </td><td>
-He checked, that the bird was blue .
+He checked that the bird was blue .
 </td><td></td></tr>
 
 <tr><td>54</td><td>
@@ -364,7 +364,7 @@ The man chooses the food.
 <tr><td>58</td><td>
 To claim
 </td><td>
-The victim claims, that the woman beat him.
+The victim claims that the woman beat him.
 </td><td>
 </td></tr>
 
@@ -386,7 +386,7 @@ Obsolete .
 <tr><td>61</td><td>
 To combine
 </td><td>
-He combined the flour, and the sugar.
+He combined the flour and the sugar.
 </td><td></td></tr>
 
 <tr><td>62</td><td>
@@ -398,7 +398,7 @@ The man complained about the patience of the teacher.
 <tr><td>63</td><td>
 To cost
 </td><td>
-The gift costs a lot of money.
+The gift costs a lot of  money.
 </td><td></td></tr>
 
 <tr><td>64</td><td>
@@ -492,7 +492,7 @@ To demand
 </td><td>
 I demand to see the evidence.
 </td><td>
-One uses this verb with a other verb.
+One uses this verb with an other verb.
 </td></tr>
 
 <tr><td>79</td><td>
@@ -570,7 +570,7 @@ The farmer exchanged his horse for a cow.
 <tr><td>90</td><td>
 To exist
 </td><td>
-A government thinks, that China doesn't exists.
+A government thinks that China does not exist.
 </td><td></td></tr>
 
 <tr><td>91</td><td>
@@ -582,7 +582,7 @@ The manager employed the person.
 <tr><td>92</td><td>
 To envy
 </td><td>
-He envies the people, which  code .
+He envies the people which  code.
 </td><td></td></tr>
 
 <tr><td>93</td><td>
@@ -725,7 +725,7 @@ The man greases the screw.
 <tr><td>116</td><td>
 To guarantee
 </td><td>
-The manager guarantees, that the machine will function.
+The manager guarantees that the machine will  function.
 </td><td></td></tr>
 
 <tr><td>117</td><td>
@@ -767,7 +767,7 @@ The secretary helps the President.
 <tr><td>123</td><td>
 To hope
 </td><td>
-The manager hopes, that people work.
+The manager hopes that people work.
 </td><td></td></tr>
 
 <tr><td>124</td><td>
@@ -803,7 +803,7 @@ The engineer hurries.
 <tr><td>129</td><td>
 To imagine
 </td><td>
-A person imagines a parcel that  comes to a school . 
+A person imagines a parcel that  comes to a school. 
 </td><td></td></tr>
 
 <tr><td>130</td><td>
@@ -953,7 +953,7 @@ The boy neglects his sister.
 <tr><td>154</td><td>
 To note
 </td><td>
-She noted, that the sponge is wet .
+She noted that the sponge is wet .
 </td><td></td></tr>
 
 <tr><td>155</td><td>
@@ -1007,7 +1007,7 @@ The five men planted the vegetables.
 <tr><td>163</td><td>
 To process
 </td><td>
-The computer program will process the data.
+The computer program will  process the data.
 </td><td></td></tr>
 
 <tr><td>164</td><td>
@@ -1073,7 +1073,7 @@ He praised her.
 <tr><td>174</td><td>
 To promise
 </td><td>
-She promises, that she does her homework.
+She promises that she does her homework.
 </td><td></td></tr>
 
 <tr><td>175</td><td>
@@ -1121,13 +1121,13 @@ He recorded the conversation.
 <tr><td>182</td><td>
 To regret
 </td><td>
-She regretted, that she choose it.
+She regretted that she choose it.
 </td><td></td></tr>
 
 <tr><td>183</td><td>
 To request
 </td><td>
-We request, that you go to the restraunt.
+We request that you go to the restraunt.
 </td><td></td></tr>
 
 <tr><td>184</td><td>
@@ -1175,7 +1175,7 @@ He received the money.
 <tr><td>191</td><td>
 To rent
 </td><td>
-You rented a automobile.
+You rented an automobile.
 </td><td></td></tr>
 
 <tr><td>192</td><td>
@@ -1199,7 +1199,7 @@ It is raining.
 <tr><td>195</td><td>
 To say
 </td><td>
-She said, that the insect is red .
+She said that the insect is red .
 </td><td></td></tr>
 
 <tr><td>196</td><td>
@@ -1235,7 +1235,7 @@ The baby is sleeping.
 <tr><td>201</td><td>
 To slip
 </td><td>
-The cat slips, and it falls.
+The cat slips and it falls.
 </td><td></td></tr>
 
 <tr><td>202</td><td>
@@ -1283,7 +1283,7 @@ He started the process.
 <tr><td>209</td><td>
 To stop
 </td><td>
-She will stop the process.
+She will  stop the process.
 </td><td></td></tr>
 
 <tr><td>210</td><td>
@@ -1569,4 +1569,3 @@ It functions.
 
 </table>
 </body>
-</html>
