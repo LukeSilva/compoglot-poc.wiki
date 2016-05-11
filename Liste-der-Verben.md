@@ -1576,13 +1576,13 @@ Er hat das Spiel beendet.
 <tr><td>258</td><td>
  bearbeiten
 </td><td>
-Sie bearbeitet die.
+Sie bearbeitet die Steuerung.
 </td><td></td></tr>
 
 <tr><td>259</td><td>
  ansehen
 </td><td>
-Sie hat die  angesehen.
+Sie hat die Steuerung angesehen.
 </td><td></td></tr>
 
 <tr><td>260</td><td>
