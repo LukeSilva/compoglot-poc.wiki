@@ -102,7 +102,7 @@ She wants a horse.
 <tr><td>15</td><td>
 To land
 </td><td>
-The plane landed.
+The airplane landed.
 </td><td></td></tr>
 
 <tr><td>16</td><td>
@@ -258,7 +258,7 @@ He burnt the tree.
 <tr><td>41</td><td>
 To burst
 </td><td>
-He burst a balloon. 
+A balloon burst. 
 </td><td></td></tr>
 
 <tr><td>42</td><td>
@@ -600,7 +600,7 @@ China exports computers.
 <tr><td>95</td><td>
 To face
 </td><td>
-The ship faces the shore. 
+He faces his fears. 
 </td><td></td></tr>
 
 <tr><td>96</td><td>
@@ -636,6 +636,7 @@ The man folds the newspaper.
 <tr><td>101</td><td>
 To force
 </td><td>
+Obsolete .
 He forced the box into the hole.
 </td><td></td></tr>
 
@@ -905,7 +906,7 @@ The game is loading.
 <tr><td>146</td><td>
 To look
 </td><td>
-The cake looks nasty .
+The cake looks tasty .
 </td><td></td></tr>
 
 <tr><td>147</td><td>
@@ -1083,9 +1084,9 @@ The manager purchased the plane.
 </td><td></td></tr>
 
 <tr><td>176</td><td>
-To play
+Obsolete .
 </td><td>
-He played the game.
+Obsolete .
 </td><td></td></tr>
 
 <tr><td>177</td><td>
@@ -1325,7 +1326,7 @@ She spits.
 <tr><td>216</td><td>
 To splash
 </td><td>
-The children were splashing themselves.
+The children were splashing in puddles.
 </td><td></td></tr>
 
 <tr><td>217</td><td>
@@ -1403,7 +1404,7 @@ You are using a computer.
 <tr><td>229</td><td>
 To undo
 </td><td>
-She undid the string.
+She undid the mistake.
 </td><td></td></tr>
 
 <tr><td>230</td><td>
@@ -1485,7 +1486,7 @@ To allow
 <tr><td>243</td><td>
 To leave
 </td><td>
-He left game.
+He left the game.
 </td><td></td></tr>
 
 <tr><td>244</td><td>
@@ -1564,6 +1565,30 @@ Obsolete .
 To function
 </td><td>
 It functions.
+</td><td></td></tr>
+
+<tr><td>257</td><td>
+To quit
+</td><td>
+He quit the game.
+</td><td></td></tr>
+
+<tr><td>258</td><td>
+To edit
+</td><td>
+She is editing the controls.
+</td><td></td></tr>
+
+<tr><td>259</td><td>
+To view
+</td><td>
+She viewed the controls.
+</td><td></td></tr>
+
+<tr><td>260</td><td>
+To die
+</td><td>
+The animal died.
 </td><td></td></tr>
 
 
