@@ -1,6 +1,6 @@
 ## What is Compoglot?
-Compoglot is a program that allows developers to create sentences in a variety of different languages through the use of a domain specific programming language, which restricts the developer to a common vocabulary and grammar.
+Compoglot allows developers to create sentences in a variety of different languages through the use of a programming language which restricts the user to a vocabulary and grammar that is common between the supported output languages.
 
 
 ## What languages does compoglot support?
-English, German, Esperanto
+English, German and Esperanto
