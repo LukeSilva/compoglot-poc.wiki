@@ -9,10 +9,4 @@ English, German and Esperanto
 
 
 ## Can I see an example?
-`[coolas@CoolArch ~]$ compoglot cmd en "(sub(n(173,0,false,true,0,false,false,false)) Verb(1) obj(1(n(504,0,false,false,0,false,false,false))) )"
-Apples are food.
-[coolas@CoolArch ~]$ compoglot cmd de "(sub(n(173,0,false,true,0,false,false,false)) Verb(1) obj(1(n(504,0,false,false,0,false,false,false))) )"
-Äpfel sind Essen.
-[coolas@CoolArch ~]$ compoglot cmd eo "(sub(n(173,0,false,true,0,false,false,false)) Verb(1) obj(1(n(504,0,false,false,0,false,false,false))) )"
-Pomoj estas manĝaĵo.
-`
+![Compoglot Example](http://i.imgur.com/ger2qzy.png)
