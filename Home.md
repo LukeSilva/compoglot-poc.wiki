@@ -4,10 +4,11 @@ Compoglot allows developers to create sentences in a variety of different langua
 Repeated use of compoglot allows developers to create localizations in without knowing the target language. As Compoglot's input language is restictive, explicit, and without ambiguities, the localizations created by Compoglot are generally quite accurate.
 
 
-## What languages does compoglot support?
-English, German and Esperanto
-
-
 ## Can I see an example?
 ![Compoglot Example](http://i.imgur.com/ger2qzy.png)
 Note that the compoglot code doesn't change in all of the examples, only the language name.
+
+
+## What languages does compoglot support?
+English, German and Esperanto
+
