@@ -10,3 +10,4 @@ English, German and Esperanto
 
 ## Can I see an example?
 ![Compoglot Example](http://i.imgur.com/ger2qzy.png)
+Note that the compoglot code doesn't change in all of the examples, only the language name.
