@@ -1,6 +1,8 @@
-# Basic Concepts
+# Concepts
 
 The compoglot language is build upon three different structures, the group, list and definition.  These structures may have a preceding name/identifier consisting of alphanumeric characters.
+
+The root node of a sentence definition in compoglot is a group, without a preceding name. The smallest valid compoglot code is therefore `{}`
 
 Structure Name | Example               | Contains                           | Notes
 ---------------|-----------------------|------------------------------------|-------
@@ -18,5 +20,6 @@ Strings may use either single or double quotes. No escaping is currently impleme
 ### Naming
 Many constructs in compoglot have two names. One longer and more descriptive, and one shorter, but less descriptive.
 
-Longer names have capitalisation for every word. Eg: ClassCase
-Shorter names are entirely lowercase Eg: sub
+Longer names have capitalisation for every word. Eg: `SentenceType`
+
+Shorter names are entirely lowercase Eg: `st`
