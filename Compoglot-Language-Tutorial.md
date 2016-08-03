@@ -9,4 +9,10 @@ Lists          | `list[ x , x ]`         | Groups, lists or definitions, separat
 Definitions    | `def(1,true,optional=7)`| Required parameters, and optional keyworded parameters, separated by commas | The basic element, which creates an object.
 
 ### Primitives
+Compoglot supports integers, strings and booleans. 
 
+Booleans can be constructed with `true` and `false ` or `T` and `F` as short hands.  
+
+Strings may use either single or double quotes. No escaping is currently implemented for special characters.
+
+### Naming
