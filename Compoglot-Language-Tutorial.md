@@ -16,3 +16,7 @@ Booleans can be constructed with `true` and `false ` or `T` and `F` as short han
 Strings may use either single or double quotes. No escaping is currently implemented for special characters.
 
 ### Naming
+Many constructs in compoglot have two names. One longer and more descriptive, and one shorter, but less descriptive.
+
+Longer names have capitalisation for every word. Eg: ClassCase
+Shorter names are entirely lowercase Eg: sub
