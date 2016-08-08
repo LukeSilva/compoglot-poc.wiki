@@ -23,3 +23,66 @@ Many constructs in compoglot have two names. One longer and more descriptive, an
 Longer names have capitalisation for every word. Eg: `SentenceType`
 
 Shorter names are entirely lowercase Eg: `st`
+
+# Construct Documentation
+
+## Noun | n (ID,Article Type,Plural) - Definition
+Defines a noun object.
+
+###Required Parameters:
+* int **ID**: The identifier number for the noun. Can be found in the Noun list for your native language.
+* int **Article**: The identifier number for the article / possessive pronoun that precedes the noun. See the table below:
+
+ ID | Article 
+----|---------
+ -2 | a / an  
+ -1 | the  
+  0 | 
+  1 | my
+  2 | your (singular & potentially informal)
+  3 | his
+  4 | her
+  5 | its
+  6 | our
+  7 | your (plural)
+  8 | their
+  9 | your (formal)
+ 10 | a lot of 
+ 11 | this
+
+* bool **Plural**: If true, the noun is made into it's plural form.
+
+###Keyword arguments:
+
+* int **Numeral | num**: The preceding numeral, displaying a count of a plural noun. 
+
+    If negative, the appropriate negative marker is added to the noun. 
+
+    If zero, the numeral is ignored. 
+    Hence, this number should be one *greater* than the number you wish to display. The value of zero is ignored, the value of 1 produces 0, the value of 2 produces 1, etc.
+
+* int **Preposition | prepos**: Adds a preposition to the noun by it's identifier.
+
+    TODO: Create a list of prepositions by their identifier numbers.
+
+* bool **Reflexive | reflex**: Ensures the reflexive form of a pronoun.
+
+    Eg: him -> himself. her -> herself
+
+* Group **GenitiveNoun | genitive**: Adds a noun which this noun possesses. Accepts a NounGroup
+
+* Group **RelativeClause | rclause**: Adds a relative clause to the noun. Accepts a RootGroup
+
+* bool **RelativeClauseEssential | rclauseessential**: Should be set to true if the relative clause for this noun is essential to the meaning of the sentence. 
+
+    In English this determines whether the word "which"(non-essential) or "that"(essential) is used to mark a relative clause.
+
+* int **RelativeClauseObj | rclauseobj**: Should be set to the number of the object that this noun should replace in the relative clause. Should be set to 0 if this noun should replace the subject of the relative clause.
+
+### Examples:
+```
+n(167,0,F)                => air
+n(167,-1,F)               => the air
+n(3,0,F,reflex=T)         => he (subject) / himself (object)
+n(157,-1,T,num=5)         => the four tests
+```
