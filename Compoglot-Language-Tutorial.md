@@ -27,7 +27,7 @@ Shorter names are entirely lowercase Eg: `st`
 # Construct Documentation
 
 ## Noun | n (ID,Article Type,Plural) - Definition
-Defines a noun object.
+Defines a noun object
 
 ###Required Parameters:
 * int **ID**: The identifier number for the noun. Can be found in the Noun list for your native language.
@@ -89,7 +89,7 @@ n(157,-1,T,num=5)         => the four tests
 ```
 
 ## Adjective | adj (ID) - Definition
-Adds an adjective to the noun in a noun group
+Defines an adjective
 
 ###Required arguments:
 
@@ -102,3 +102,15 @@ Adds an adjective to the noun in a noun group
 adj(23)                   => blue
 Adjective(23)             => blue
 ```
+
+## It | it (ID) - Definition
+Creates the correct pronoun to represent an object. Usually 'it' in English, however will pick the correct genered pronoun in langauges with genders
+
+### Required arguments:
+
+* int **ID**: The identifier number of the noun to represent with a pronoun
+
+### Examples:
+```
+it(167)                    => it (en)  |  sie (de)
+it(156)                    => it (en)  |  er  (de)
