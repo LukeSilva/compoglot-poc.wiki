@@ -4,7 +4,7 @@ In language, often there are words that are spelt the same and yet have subtly d
 
 ## Specifications
 
-Compoglot gives every meaning of a word a unique ID. You can retrieve the actual word for a given ID by writing `Noun(23)` for getting the noun with the ID of 23. Each of these must be comma separated inside a pair of braces to group words belonging to a sentence: `{ Noun(12), Noun(131), Noun(52) }`. This would create a sentence (technically a fragment) containing 3 different nouns.
+Compoglot gives every meaning of a word a unique ID. You can retrieve the actual word for a given ID by writing `Noun(23)` for getting the noun with the ID of 23. Each of these must be space separated inside a pair of braces to group words belonging to a phrase: `{ Noun(12) Noun(131) Noun(52) }`. This would create a phrase consisting of 3 different nouns.
 
 # Concepts
 
