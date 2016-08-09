@@ -82,7 +82,23 @@ Defines a noun object.
 ### Examples:
 ```
 n(167,0,F)                => air
+Noun(167,0,F)             => air
 n(167,-1,F)               => the air
 n(3,0,F,reflex=T)         => he (subject) / himself (object)
 n(157,-1,T,num=5)         => the four tests
+```
+
+## Adjective | adj (ID) - Definition
+Adds an adjective to the noun in a noun group
+
+###Required arguments:
+
+* int **ID**: The identifier number of the adjective to add
+
+    TODO: Create a list of adjectives.
+
+### Examples:
+```
+adj(23)                   => blue
+Adjective(23)             => blue
 ```
