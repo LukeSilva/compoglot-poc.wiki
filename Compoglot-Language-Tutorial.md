@@ -37,7 +37,7 @@ Shorter names are entirely lowercase Eg: `st`
 ## Noun | n (ID,Article Type,Plural) - Definition
 Defines a noun object
 
-###Required Parameters:
+###Required arguments:
 * int **ID**: The identifier number for the noun. Can be found in the Noun list for your native language.
 * int **Article**: The identifier number for the article / possessive pronoun that precedes the noun. See the table below:
 
@@ -60,7 +60,7 @@ Defines a noun object
 
 * bool **Plural**: If true, the noun is made into it's plural form.
 
-###Keyword arguments:
+###Keyword (optional) arguments:
 
 * int **Numeral | num**: The preceding numeral, displaying a count of a plural noun. 
 
@@ -122,3 +122,70 @@ Creates the correct pronoun to represent an object. Usually 'it' in English, how
 ```
 it(167)                    => it (en)  |  sie (de)
 it(156)                    => it (en)  |  er  (de)
+```
+
+## SentenceType | st (Sentence Type) - Definition
+Sets the tense, and voice of the sentence
+
+### Required arguments:
+
+* int **Sentence Type**: The sentence type of the current sentence. Can be one of the following:
+
+    **Note**: Not all sentence types are different for every language. Compoglot will use the closest available tenses in the output language.
+
+ ID | Notes                                          |  Example
+----|------------------------------------------------|---------
+ 0  | Present tense (progressive)                    | I am going.
+ 1  | Present tense (simple)                         | I go.
+ 2  | Recent past tense                              | I went.
+ 3  | Recent past tense (formal)                     | I went.
+ 4  | Recent past tense (progressive)                | I was going.
+ 5  | Recent past tense (formal & progressive)       | I was going.
+ 6  | Distant past tense                             | I have gone.
+ 7  | Distant past tense (formal)                    | I have gone.
+ 8  | Distant past tense (progressive)               | I have been going.
+ 9  | Distant past tense (formal & progressive)      | I have been going.
+ 10 | (Near) Future tense                            | I will go.
+ 11 | (Near) Future tense (progressive)              | I will be going.
+ 12 | (Distant) Future tense                         | I will go.
+ 13 | (Distant) Future tense (progressive)           | I will be going.
+ 14 | Future past tense                              | I will go.
+ 15 | Future past tense (progressive)                | I will be going.
+ 16 | Present passive tense (progressive)            | It is being eaten.
+ 17 | Present passive tense (simple)                 | It is eaten.
+ 18 | Recent past passive tense                      | It was eaten.
+ 19 | Recent past passive tense (formal)             | It was eaten.
+ 20 | Recent past passive tense (progressive)        | It was being eaten.
+ 21 | Recent past passive tense (formal & progressive)| It was being eaten.
+ 22 | Distant past passive tense                     | It has been eaten.
+ 23 | Distant past passive tense (formal)            | It has been eaten.
+ 24 | Distant past passive tense (progressive)       | It has been being eaten.
+ 25 | Distant past passive tense (formal & progressive)| It has been being eaten.
+ 26 | (Near) Future passive tense                    | It will be eaten.
+ 27 | (Near) Future passive tense (progressive)      | It will be being eaten.
+ 28 | (Distant) Future passive tense                 | It will be eaten.
+ 29 | (Distant) Future passive tense (progressive)   | It will be eaten.
+ 30 | Future past passive tense                      | It will have been eaten.
+ 31 | Future past passive tense (progressive)        | It will have been being eaten.
+ 32 | Button text                                    | Save File
+
+###Keyword (optional) arguments:
+
+* bool **Negate | neg**: If true, the sentence is negated.
+
+* bool **question**: If true, the sentence is formed as a question.
+
+* int **Punctuation | punc**: Set's the punctuation mark at the end of the sentence. Can be one of the following values
+
+ ID | Notes
+----|-------
+ 0  | No punctuation is added at the end of the sentence.
+ 1  | A full stop or question mark is added at the end of the sentence, depending on if the sentence is a question or not.
+
+###Examples:
+```
+st(1)            ________  => I go.
+st(1,neg=T)      ________  => I did not go.
+st(1,question=T) ________  => Did you go?
+st(1,punc=0)     ________  => I go
+```
