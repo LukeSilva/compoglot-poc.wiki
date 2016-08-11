@@ -2,10 +2,6 @@
 
 In language, often there are words that are spelt the same and yet have subtly different meanings. For instance, in the phrase `I drank water from my glass`, "glass" refers to the rounded cup used for drinking out of. On the other hand, in the phrase `My windows are made of glass`, the word "glass" refers to the transparent substance that commonly used to make windows. These subtly different but look-alike words are one of the sources of error in tools like Google translate. By specifying which meaning of the word `glass` you chose, Compoglot can generate translations far better than it would be able to by attempting to guess the meaning.
 
-## Specifications
-
-Compoglot gives every meaning of a word a unique ID. You can retrieve the actual word for a given ID by writing `Noun(23)` for getting the noun with the ID of 23. Each of these must be space separated inside a pair of braces to group words belonging to a phrase: `{ Noun(12) Noun(131) Noun(52) }`. This would create a phrase consisting of 3 different nouns.
-
 # Concepts
 
 The compoglot language is build upon three different structures, the group, list and definition.  These structures may have a preceding name/identifier consisting of alphanumeric characters.
