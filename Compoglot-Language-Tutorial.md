@@ -30,6 +30,15 @@ Shorter names are entirely lowercase Eg: `st`
 
 # Construct Documentation
 
+### Table of contents:
+
+* [NounGroup]()
+    * [Noun](#Noun)
+    * [Adjective](#Adjective)
+    * [It](#It)
+
+
+<a name="Noun"></a>
 ## Noun | n (ID,Article Type,Plural) - Definition
 Defines a noun object
 
@@ -92,6 +101,7 @@ n(3,0,F,reflex=T)         => he (subject) / himself (object)
 n(157,-1,T,num=5)         => the four tests
 ```
 
+<a name="Adjective"></a>
 ## Adjective | adj (ID) - Definition
 Defines an adjective
 
@@ -106,7 +116,7 @@ Defines an adjective
 adj(23)                   => blue
 Adjective(23)             => blue
 ```
-
+<a name="It"></a>
 ## It | it (ID) - Definition
 Creates the correct pronoun to represent an object. Usually 'it' in English, however will pick the correct genered pronoun in langauges with genders
 
