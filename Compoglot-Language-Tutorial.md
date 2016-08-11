@@ -39,10 +39,10 @@ Shorter names are entirely lowercase Eg: `st`
         * ObjectList
             * [NounGroup](#TOCNounGroup)
 
-
+    * [Verb](#Verb)
     * [SentenceType](#SentenceType)
     * [Clause](#Clause)
-    * [Verb](#Verb)
+
 
 
 <a name="TOCNounGroup"></a>
