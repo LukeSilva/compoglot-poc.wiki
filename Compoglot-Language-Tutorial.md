@@ -200,3 +200,16 @@ Adds another clause to the sentence.
 ```
 clause(3,{ sub[{n(3,0,F)}] Verb1(233) st(2) })  => and he waved
 ```
+
+## Verb{1,2,3} (VerbID) - Definition
+Adds an (extended) verb to the sentence. Sets either ExtVerb1, ExtVerb2 or ExtVerb3 depending on it's name.
+
+### Required arguments:
+
+* int **VerbID**: The ID of the verb to add to the sentence.
+
+###Examples:
+```
+Verb1(233)                 => wave
+Verb1(4) Verb2(21)         => can swim
+```
