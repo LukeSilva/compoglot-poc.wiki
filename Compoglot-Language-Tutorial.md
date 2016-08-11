@@ -32,6 +32,20 @@ Shorter names are entirely lowercase Eg: `st`
 
 ### Table of contents:
 
+* RootGroup
+    * SubjectList
+        * [NounGroup](#TOCNounGroup)
+    * ObjectGroup
+        * ObjectList
+            * [NounGroup](#TOCNounGroup)
+
+
+    * [SentenceType](#SentenceType)
+    * [Clause](#Clause)
+    * [Verb](#Verb)
+
+
+<a name="TOCNounGroup"></a>
 * [NounGroup]()
     * [Noun](#Noun)
     * [Adjective](#Adjective)
@@ -130,6 +144,21 @@ it(167)                    => it (en)  |  sie (de)
 it(156)                    => it (en)  |  er  (de)
 ```
 
+<a name="Verb"><a/>
+## Verb{1,2,3} (VerbID) - Definition
+Adds an (extended) verb to the sentence. Sets either ExtVerb1, ExtVerb2 or ExtVerb3 depending on it's name.
+
+### Required arguments:
+
+* int **VerbID**: The ID of the verb to add to the sentence.
+
+###Examples:
+```
+Verb1(233)                 => wave
+Verb1(4) Verb2(21)         => can swim
+```
+
+<a name="SentenceType"><a/>
 ## SentenceType | st (Sentence Type) - Definition
 Sets the tense, and voice of the sentence
 
@@ -196,6 +225,7 @@ st(1,question=T) ________  => Did you go?
 st(1,punc=0)     ________  => I go
 ```
 
+<a name="Clause"><a/>
 ## Clause | clause (Conjunction,clause) - Definition
 Adds another clause to the sentence.
 
@@ -209,17 +239,4 @@ Adds another clause to the sentence.
 ###Examples:
 ```
 clause(3,{ sub[{n(3,0,F)}] Verb1(233) st(2) })  => and he waved
-```
-
-## Verb{1,2,3} (VerbID) - Definition
-Adds an (extended) verb to the sentence. Sets either ExtVerb1, ExtVerb2 or ExtVerb3 depending on it's name.
-
-### Required arguments:
-
-* int **VerbID**: The ID of the verb to add to the sentence.
-
-###Examples:
-```
-Verb1(233)                 => wave
-Verb1(4) Verb2(21)         => can swim
 ```
