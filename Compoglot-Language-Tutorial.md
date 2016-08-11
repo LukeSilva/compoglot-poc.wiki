@@ -185,3 +185,18 @@ st(1,neg=T)      ________  => I did not go.
 st(1,question=T) ________  => Did you go?
 st(1,punc=0)     ________  => I go
 ```
+
+## Clause | clause (Conjunction,clause) - Definition
+Adds another clause to the sentence.
+
+### Required arguments:
+
+* int **Conjunction**: The ID of the conjunction to use to join the two clauses.
+    **TODO**:Create a list of conjunctions
+
+* int **clause**: A RootGroup containing the clause to add after this clause.
+
+###Examples:
+```
+clause(3,{ sub[{n(3,0,F)}] Verb1(233) st(2) })  => and he waved
+```
