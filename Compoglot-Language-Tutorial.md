@@ -33,7 +33,7 @@ Shorter names are entirely lowercase Eg: `st`
 ### Table of contents:
 
 * RootGroup
-    * SubjectList
+    * [SubjectList](#SubjectList)
         * [NounGroup](#NounGroup)
             * [Noun](#Noun)
             * [Adjective](#Adjective)
@@ -49,13 +49,23 @@ Shorter names are entirely lowercase Eg: `st`
     * [Clause](#Clause)
 
 
+<a name="SubjectList"><a/>
+## SubjectList - List - sub | Subject
+A list that may hold NounGroups
+
+###Examples
+```
+sub[{n(2,0,F)}, {n(1,0,F)}]        => you and I
+sub[{n(842,0,F) adj(25)}]          => brown paper
+```
+
 <a name="NounGroup"></a>
 ## NounGroup - Group
 A group that may hold Noun, Adjective and It definitions.
 
 ###Examples
 ```
-{Noun(842,0,F) It(25)}      => brown paper
+{Noun(842,0,F) Adjective(25)}      => brown paper
 ```
 
 <a name="Noun"></a>
@@ -112,7 +122,7 @@ Defines a noun object
 
 * int **RelativeClauseObj | rclauseobj**: Should be set to the number of the object that this noun should replace in the relative clause. Should be set to 0 if this noun should replace the subject of the relative clause.
 
-### Examples:
+###Examples:
 ```
 n(167,0,F)                => air
 Noun(167,0,F)             => air
