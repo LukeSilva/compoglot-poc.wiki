@@ -38,8 +38,8 @@ Shorter names are entirely lowercase Eg: `st`
             * [Noun](#Noun)
             * [Adjective](#Adjective)
             * [It](#It)
-    * ObjectGroup
-        * ObjectList
+    * [ObjectGroup](#ObjectGroup)
+        * ObjectList]
             * [NounGroup](#NounGroup)
                 * [Noun](#Noun)
                 * [Adjective](#Adjective)
@@ -49,14 +49,40 @@ Shorter names are entirely lowercase Eg: `st`
     * [Clause](#Clause)
 
 
-<a name="SubjectList"><a/>
+<a name="SubjectList"></a>
 ## SubjectList - List - sub | Subject
-A list that may hold NounGroups
+A list that may hold NounGroups. 
+Stores all the nouns for the subject in a single object.
 
 ###Examples
 ```
 sub[{n(2,0,F)}, {n(1,0,F)}]        => you and I
 sub[{n(842,0,F) adj(25)}]          => brown paper
+```
+
+<a name="ObjectGroup"></a>
+## ObjectGroup - Group - obj | Object
+A group that holds ObjectLists
+Holds all of the objects in a single object.
+
+###Examples
+```
+obj{ 1[{n(1,0,F)}] }               => me
+obj{ 1[{n(842,-1,F) adj(25)}] 2[{n(2,0,F)}] => the brown paper(1)   you(2)
+```
+
+<a name="ObjectList"></a>
+## ObjectList - List - 1 | 2 | 3 | 4 | 5 | 6 | 7 
+A list that holds NounGroups for a particular object.
+The preceding name for this list is the number of the object that should be filled by this list.
+
+As a general rule, the direct object of a sentence is usually numbered 1. 
+
+###Examples
+```
+1[{n(1,0,F)}]            => me
+2[{n(3,0,F)}]            => him
+1[{n(842,-1,F)}]         => the paper
 ```
 
 <a name="NounGroup"></a>
