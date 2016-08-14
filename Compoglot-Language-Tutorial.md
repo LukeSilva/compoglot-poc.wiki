@@ -34,23 +34,29 @@ Shorter names are entirely lowercase Eg: `st`
 
 * RootGroup
     * SubjectList
-        * [NounGroup](#TOCNounGroup)
+        * [NounGroup](#NounGroup)
+            * [Noun](#Noun)
+            * [Adjective](#Adjective)
+            * [It](#It)
     * ObjectGroup
         * ObjectList
-            * [NounGroup](#TOCNounGroup)
-
+            * [NounGroup](#NounGroup)
+                * [Noun](#Noun)
+                * [Adjective](#Adjective)
+                * [It](#It)
     * [Verb](#Verb)
     * [SentenceType](#SentenceType)
     * [Clause](#Clause)
 
 
+<a name="NounGroup"></a>
+## NounGroup - Group
+A group that may hold Noun, Adjective and It definitions.
 
-<a name="TOCNounGroup"></a>
-* [NounGroup]()
-    * [Noun](#Noun)
-    * [Adjective](#Adjective)
-    * [It](#It)
-
+###Examples
+```
+{Noun(842,0,F) It(25)}      => brown paper
+```
 
 <a name="Noun"></a>
 ## Noun | n (ID,Article Type,Plural) - Definition
