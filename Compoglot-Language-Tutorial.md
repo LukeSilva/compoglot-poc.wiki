@@ -39,7 +39,7 @@ Shorter names are entirely lowercase Eg: `st`
             * [Adjective](#Adjective)
             * [It](#It)
     * [ObjectGroup](#ObjectGroup)
-        * ObjectList]
+        * [ObjectList](#ObjectList)
             * [NounGroup](#NounGroup)
                 * [Noun](#Noun)
                 * [Adjective](#Adjective)
@@ -51,7 +51,7 @@ Shorter names are entirely lowercase Eg: `st`
 
 <a name="SubjectList"></a>
 ## SubjectList - List - sub | Subject
-A list that may hold NounGroups. 
+A list that may hold [NounGroup](#NounGroup)s. 
 Stores all the nouns for the subject in a single object.
 
 ###Examples
@@ -62,7 +62,7 @@ sub[{n(842,0,F) adj(25)}]          => brown paper
 
 <a name="ObjectGroup"></a>
 ## ObjectGroup - Group - obj | Object
-A group that holds ObjectLists
+A group that holds [ObjectList](#ObjectList)s
 Holds all of the objects in a single object.
 
 ###Examples
@@ -73,7 +73,7 @@ obj{ 1[{n(842,-1,F) adj(25)}] 2[{n(2,0,F)}] => the brown paper(1)   you(2)
 
 <a name="ObjectList"></a>
 ## ObjectList - List - 1 | 2 | 3 | 4 | 5 | 6 | 7 
-A list that holds NounGroups for a particular object.
+A list that holds [NounGroup](#NounGroup)s for a particular object.
 The preceding name for this list is the number of the object that should be filled by this list.
 
 As a general rule, the direct object of a sentence is usually numbered 1. 
