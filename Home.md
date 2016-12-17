@@ -1,6 +1,6 @@
 ## What is Compoglot?
-Compoglot is a tool that allows developers to easily create localizations in a variety of different languages without necessarily knowing them. Compoglot uses a programming language as it's input which restricts the user to a vocabulary and grammar that is common between the supported output languages. As this programming language is explicit and without ambiguities, the localizations created by Compoglot are generally quite accurate.
 
+Compoglot defines a subset of natural language that is common between a variety of different natural languages.  Perfect machine translations can be made from this common subset into these natural languages with the compoglot tool, allowing developers to create localisations for a variety of different languages, without knowing every single language that they wish to target.
 
 ## Can I see an example?
 ![Compoglot Example](http://i.imgur.com/HlDOhj7.png)
