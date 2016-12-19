@@ -57,7 +57,7 @@ If we run this through compoglot, we can create this sentence in a variety of di
 The dog bites the man.
 > compoglot cmd de "{ Subject[{Noun(397,-1,F)}] Verb1(35) Object{1[ { Noun(724,-1,F) } ]} }"
 Der Hund beißt der Mann.
-> compoglot cmd eo "{ Subject[{Noun(397,-1,F)}]Verb1(35) Object{1[ { Noun(724,-1,F) } ]} }"
+> compoglot cmd eo "{ Subject[{Noun(397,-1,F)}] Verb1(35) Object{1[ { Noun(724,-1,F) } ]} }"
 La hundo mordas la viron.
 ```
 
